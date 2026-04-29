@@ -1,0 +1,50 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+.claude/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# Server (NestJS)
+server/dist/
+
+# Client (Vite)
+client/dist/
+client/dist-ssr/
+client/*.local
+client/__screenshots__/
+client/*.timestamp-*-*.mjs
+
+# Prisma
+server/generated/
+
+# Docker volumes (local)
+postgres_data/
+
+# Personal notes (kept locally, not pushed)
+LEARNING_PLAN.md
+NESTJS_DECORATORS.md
